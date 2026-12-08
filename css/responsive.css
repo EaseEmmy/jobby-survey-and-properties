@@ -1,0 +1,97 @@
+@media (max-width: 1023px) {
+  .container { width: min(100% - 48px, var(--container)); }
+  .section { padding: 80px 0; }
+  .site-header { height: 76px; }
+  .brand-logo { width: 112px; height: 70px; }
+  .menu-toggle { display: block; }
+  .primary-nav { position: fixed; inset: 76px 0 auto; min-height: calc(100vh - 76px); background: var(--cream); display: flex; flex-direction: column; align-items: stretch; gap: 0; padding: 20px 24px 40px; transform: translateX(100%); transition: transform .25s ease; }
+  .primary-nav.open { transform: translateX(0); }
+  .primary-nav > a { min-height: 58px; display: flex; align-items: center; border-bottom: 1px solid rgba(11,83,46,.1); }
+  .primary-nav .nav-cta { border: 0; justify-content: space-between; margin: 18px 0 0; }
+  .menu-toggle[aria-expanded="true"] span:first-child { transform: translateY(4px) rotate(45deg); }
+  .menu-toggle[aria-expanded="true"] span:last-child { transform: translateY(-4px) rotate(-45deg); }
+  .hero-grid { grid-template-columns: 55% 45%; }
+  .hero h1 { font-size: 52px; }
+  .hero-enquiry { height: 460px; }
+  .hero-photo { width: 100%; right: -30px; height: 430px; }
+  .floating-one { right: -5px; }
+  .floating-two { display: none; }
+  .enquiry-card { left: -20px; width: 300px; }
+  .promise-grid article { padding: 0 20px; }
+  .services-grid { grid-template-columns: repeat(2, 1fr); }
+  .service-card, .service-card:nth-child(4) { grid-column: auto; }
+  .service-card:last-child { grid-column: 1 / -1; width: calc(50% - 8px); justify-self: center; }
+  .approach-grid { grid-template-columns: 44% 56%; }
+  .approach-copy { padding-left: 40px; }
+  .approach-image { height: 500px; }
+  .questions-grid { grid-template-columns: 32% 68%; gap: 24px; }
+  .contact-grid { grid-template-columns: 34% 66%; gap: 32px; }
+  .footer-grid { grid-template-columns: 1.5fr 1fr 1fr; }
+  .footer-contact { grid-column: 1 / -1; border-top: 1px solid rgba(255,255,255,.1); padding-top: 24px; }
+}
+
+@media (max-width: 767px) {
+  .container { width: calc(100% - 36px); }
+  .section { padding: 64px 0; }
+  .brand-logo { width: 108px; height: 68px; }
+  .hero { min-height: auto; }
+  .hero-grid { min-height: auto; grid-template-columns: 1fr; }
+  .hero-copy { padding: 58px 0 36px; }
+  .hero h1 { font-size: clamp(39px, 11vw, 46px); letter-spacing: -1.8px; }
+  .hero-lead { font-size: 16px; margin: 20px 0 24px; }
+  .hero-actions { flex-direction: column; align-items: stretch; }
+  .hero-actions .button { width: 100%; }
+  .hero-enquiry { height: 500px; width: 100%; }
+  .hero-photo { width: calc(100% - 20px); right: 0; height: 410px; }
+  .floating-service { display: none; }
+  .enquiry-card { left: 10px; bottom: 28px; width: calc(100% - 20px); }
+  .promise-grid { grid-template-columns: 1fr; padding: 12px 0; }
+  .promise-grid article, .promise-grid article:first-child { min-height: 82px; border-right: 0; border-bottom: 1px solid rgba(11,83,46,.12); padding: 12px 0; }
+  .promise-grid article:last-child { border-bottom: 0; }
+  .section-heading h2, .approach h2, .questions h2, .process h2, .location-panel h2, .contact h2 { font-size: 34px; letter-spacing: -1.5px; }
+  .section-heading { margin-bottom: 32px; }
+  .services-grid { grid-template-columns: 1fr; }
+  .service-card, .service-card:nth-child(4), .service-card:last-child { grid-column: auto; width: 100%; min-height: 390px; }
+  .service-art { height: 180px; }
+  .service-card > p { min-height: auto; }
+  .approach-grid { grid-template-columns: 1fr; }
+  .approach-image { height: 420px; margin-bottom: 40px; }
+  .approach-photo { width: calc(100% - 28px); }
+  .experience-note { width: 180px; min-height: 130px; bottom: 24px; }
+  .approach-copy { padding-left: 0; }
+  .mission-vision { grid-template-columns: 1fr; gap: 18px; }
+  .questions-grid { grid-template-columns: 1fr; }
+  .questions-heading { position: static; }
+  .faq-item button { min-height: 68px; font-size: 17px; }
+  .faq-answer p { margin-right: 20px; }
+  .process-heading { margin-bottom: 42px; }
+  .process-grid { grid-template-columns: 1fr; gap: 34px; }
+  .process-step > span { font-size: 44px; }
+  .process .button { width: 100%; text-align: center; }
+  .work-grid { grid-template-columns: 1fr; }
+  .project-photo { height: 340px; }
+  .marquee-card { flex-basis: 210px; height: 138px; }
+  .location-panel { display: block; min-height: 360px; padding: 36px 26px; }
+  .location-detail { width: 100%; margin-top: 44px; border-left: 0; border-top: 1px solid rgba(11,83,46,.15); padding: 28px 0 0; }
+  .contact-grid { grid-template-columns: 1fr; }
+  .contact-direct { margin-top: 28px; }
+  .enquiry-form { padding: 22px 18px; }
+  .form-row { grid-template-columns: 1fr; gap: 0; }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 36px 24px; }
+  .footer-brand { grid-column: 1 / -1; }
+  .footer-contact { grid-column: 1 / -1; }
+  .footer-bottom { align-items: center; }
+  .floating-whatsapp { right: 16px; bottom: 16px; width: 54px; height: 54px; }
+}
+
+@media (max-width: 479px) {
+  .container { width: calc(100% - 32px); }
+  .hero h1 { font-size: 39px; }
+  .hero-enquiry { height: 470px; }
+  .hero-photo { height: 390px; }
+  .enquiry-card { padding: 16px; }
+  .section-heading h2, .approach h2, .questions h2, .process h2, .location-panel h2, .contact h2 { font-size: 32px; }
+  .project-photo { height: 300px; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .footer-brand, .footer-contact { grid-column: auto; }
+}
